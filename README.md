@@ -285,13 +285,13 @@ Designing and developing enterprise AI solutions focused on Generative AI, machi
 
 ---
 
-# 📊 Contribution Activity
+<!-- # 📊 Contribution Activity
 
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh-kumar-pandey&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD"/>
 
-</div>
+</div> -->
 
 ---
 
