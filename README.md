@@ -267,9 +267,9 @@ Designing and developing enterprise AI solutions focused on Generative AI, machi
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nitesh-kumar-pandey&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
+<!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nitesh-kumar-pandey&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/> -->
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nitesh-kumar-pandey&theme=midnight-purple&hide_border=true"/>
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nitesh-kumar-pandey&theme=midnight-purple&hide_border=true&timezone=Asia/Kolkata"/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh-kumar-pandey&layout=compact&theme=midnight-purple&hide_border=true"/>
 
