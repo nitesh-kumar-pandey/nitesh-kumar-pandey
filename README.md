@@ -141,24 +141,6 @@ A production-ready remote Model Context Protocol server enabling AI assistants l
 </details>
 
 <details>
-<summary><b>🏥 Hospital AI System</b></summary>
-
-### Production-Ready Hospital Triage & Resource Management Platform
-
-| Metric | Details |
-|---------|---------|
-| Stack | LangGraph, FastAPI, Streamlit, Python |
-| Scale | Multi-Agent Healthcare Workflow |
-| Performance | Low-Latency Decision Routing |
-| Security | Role-Based Access & API Security |
-| Impact | Improved Resource Allocation & Triage |
-| Repository | https://github.com/nitesh-kumar-pandey/hospital_ai_system |
-
-This project delivers an intelligent hospital management workflow powered by AI-driven triage, resource allocation, and decision support. The architecture leverages modern agent orchestration patterns and production-ready backend services.
-
-</details>
-
-<details>
 <summary><b>📚 InfoWave-AI</b></summary>
 
 ### Enterprise Retrieval-Augmented Generation Platform
@@ -173,6 +155,42 @@ This project delivers an intelligent hospital management workflow powered by AI-
 | Repository | https://github.com/nitesh-kumar-pandey/InfoWave-AI |
 
 A high-performance RAG platform enabling users to query PDFs and web content through intelligent retrieval pipelines, contextual search, and LLM-powered reasoning.
+
+</details>
+
+<details>
+<summary><b>🧠 ResearchMind</b></summary>
+
+### Evidence-Aware AI Research & Reporting Platform
+
+| Metric | Details |
+|---------|---------|
+| Stack | Flask, LangGraph, Groq, Tavily, SQLite |
+| Scale | Parallel Web Search, PDF/HTML Reading & Multi-Format Exports |
+| Performance | Live SSE Pipeline Streaming with Stage Timings & Caching |
+| Security | bcrypt Auth, CSRF Protection & Private-Network URL Blocking |
+| Impact | Traceable Reports with Fact-Check & Critic Review Loop |
+| Repository | https://github.com/nitesh-kumar-pandey/researchmind |
+
+ResearchMind turns a research question into a structured, reviewable report by searching the web in parallel, gathering page text, drafting the report, running a fact-check against retrieved sources, and performing a bounded critic review before exporting to Markdown, PDF, or DOCX.
+
+</details>
+
+<details>
+<summary><b>🏥 Hospital AI System</b></summary>
+
+### Production-Ready Hospital Triage & Resource Management Platform
+
+| Metric | Details |
+|---------|---------|
+| Stack | LangGraph, FastAPI, Streamlit, Python |
+| Scale | Multi-Agent Healthcare Workflow |
+| Performance | Low-Latency Decision Routing |
+| Security | Role-Based Access & API Security |
+| Impact | Improved Resource Allocation & Triage |
+| Repository | https://github.com/nitesh-kumar-pandey/hospital_ai_system |
+
+This project delivers an intelligent hospital management workflow powered by AI-driven triage, resource allocation, and decision support. The architecture leverages modern agent orchestration patterns and production-ready backend services.
 
 </details>
 
