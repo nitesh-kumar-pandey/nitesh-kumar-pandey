@@ -195,24 +195,6 @@ This project delivers an intelligent hospital management workflow powered by AI-
 </details>
 
 <details>
-<summary><b>🤖 Job Apply Agent</b></summary>
-
-### Automated Job Search & Application AI Agent
-
-| Metric | Details |
-|---------|---------|
-| Stack | FastAPI, Groq, Playwright, PostgreSQL (Supabase), Python |
-| Scale | Multi-Page "Neural Command Deck" Dashboard & Daily Scheduler |
-| Performance | Automated RSS/API Job Scouting & JD Parsing |
-| Security | Environment-Secured Credentials & Controlled Automation |
-| Impact | End-to-End Auto-Filling & Application Email Workflows |
-| Repository | https://github.com/nitesh-kumar-pandey/job-apply-agent |
-
-An intelligent automation agent that scouts matching jobs, parses job descriptions, sends tailored application emails, and auto-fills web forms using Playwright alongside a polished 5-page dashboard.
-
-</details>
-
-<details>
 <summary><b>🍽 Restaurant Rating Prediction System</b></summary>
 
 ### End-to-End Machine Learning Prediction Platform
