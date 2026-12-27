@@ -123,6 +123,24 @@ I enjoy designing enterprise solutions that bridge research and production, tran
 # 🚀  Featured Projects
 
 <details>
+<summary><b>🔌 GitHub MCP Server v3</b></summary>
+
+### Remote Model Context Protocol (MCP) Server for GitHub
+
+| Metric | Details |
+|---------|---------|
+| Stack | FastMCP, FastAPI, PostgreSQL, SQLite, Python |
+| Scale | Remote MCP Integration for Claude Desktop & Web |
+| Performance | Low-Latency Tool Execution & Streaming |
+| Security | OAuth 2.1 with PKCE Authentication |
+| Impact | Seamless AI-Driven GitHub Workflow Automation |
+| Endpoint | https://github-mcp-server-2.onrender.com/mcp |
+
+A production-ready remote Model Context Protocol server enabling AI assistants like Claude to securely interact with GitHub repositories, issues, and workflows via OAuth 2.1 with PKCE.
+
+</details>
+
+<details>
 <summary><b>🏥 Hospital AI System</b></summary>
 
 ### Production-Ready Hospital Triage & Resource Management Platform
@@ -155,6 +173,24 @@ This project delivers an intelligent hospital management workflow powered by AI-
 | Repository | https://github.com/nitesh-kumar-pandey/InfoWave-AI |
 
 A high-performance RAG platform enabling users to query PDFs and web content through intelligent retrieval pipelines, contextual search, and LLM-powered reasoning.
+
+</details>
+
+<details>
+<summary><b>🤖 Job Apply Agent</b></summary>
+
+### Automated Job Search & Application AI Agent
+
+| Metric | Details |
+|---------|---------|
+| Stack | FastAPI, Groq, Playwright, PostgreSQL (Supabase), Python |
+| Scale | Multi-Page "Neural Command Deck" Dashboard & Daily Scheduler |
+| Performance | Automated RSS/API Job Scouting & JD Parsing |
+| Security | Environment-Secured Credentials & Controlled Automation |
+| Impact | End-to-End Auto-Filling & Application Email Workflows |
+| Repository | https://github.com/nitesh-kumar-pandey/job-apply-agent |
+
+An intelligent automation agent that scouts matching jobs, parses job descriptions, sends tailored application emails, and auto-fills web forms using Playwright alongside a polished 5-page dashboard.
 
 </details>
 
@@ -195,6 +231,7 @@ An interactive storytelling and appreciation experience demonstrating frontend e
 </details>
 
 ---
+
 
 # 💼 Experience
 
