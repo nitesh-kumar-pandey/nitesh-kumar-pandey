@@ -304,7 +304,7 @@ Designing and developing enterprise AI solutions focused on Generative AI, machi
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nitesh-kumar-pandey&theme=midnight-purple&hide_border=true&timezone=Asia/Kolkata&v=2"/>
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nitesh-kumar-pandey&theme=midnight-purple&hide_border=true&timezone=Asia/Kolkata&v=3"/>
 
 </div>
 
